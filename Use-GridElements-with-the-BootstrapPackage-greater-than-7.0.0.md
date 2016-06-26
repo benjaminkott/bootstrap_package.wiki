@@ -1,5 +1,5 @@
 GridElements is not by default compatible with the bootstrap_package. 
-However her is some TypoScript Magic to correct the behaviour.
+However here is some TypoScript Magic to correct the behaviour.
 
 ## TypoScript Setup
 

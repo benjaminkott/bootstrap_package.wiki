@@ -17,13 +17,6 @@ lib.gridelements.defaultGridSetup {
         }
     }
 }
-lib.gridelements.defaultRendering = USER
-lib.gridelements.defaultRendering {
-    userFunc = GridElementsTeam\Gridelements\Plugin\Gridelements->main
-    setup {
-        default < lib.gridelements.defaultGridSetup
-    }
-}
 
 #############################
 #### CTYPE: GRIDELEMENTS ####

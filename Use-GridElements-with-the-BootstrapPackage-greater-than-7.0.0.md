@@ -64,7 +64,7 @@ tt_content.gridelements_pi1 {
 tt_content.gridelements_view < tt_content.gridelements_pi1
 ```
 
-## Example Grid configuration ##
+## Example Configuration for Record UID-3 ##
 ```
 tt_content.gridelements_pi1.variables.content.setup {
     3 < lib.gridelements.defaultGridSetup
@@ -79,8 +79,6 @@ tt_content.gridelements_pi1.variables.content.setup {
     }
 }
 ```
-
-
 
 
 ## Content Element Template (GridElements.html)

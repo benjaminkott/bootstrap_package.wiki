@@ -64,6 +64,25 @@ tt_content.gridelements_pi1 {
 tt_content.gridelements_view < tt_content.gridelements_pi1
 ```
 
+## Example Grid configuration ##
+```
+tt_content.gridelements_pi1.variables.content.setup {
+    3 < lib.gridelements.defaultGridSetup
+    3 {
+        columns {
+            10 < .default
+            10.wrap = <div class="col-md-6">|</div>
+            20 < .default
+            20.wrap = <div class="col-md-6">|</div>
+        }
+        wrap = <div class="row">|</div>
+    }
+}
+```
+
+
+
+
 ## Content Element Template (GridElements.html)
 
 ```

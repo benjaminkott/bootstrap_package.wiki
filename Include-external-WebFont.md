@@ -1,5 +1,5 @@
-Product: Fontawesome Free
-Vendor: https://fontawesome.com/
+* Product: Font Awesome Free
+* Vendor: https://fontawesome.com/
 
 ```
 page.includeCSSLibs {

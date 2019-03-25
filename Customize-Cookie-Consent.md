@@ -29,6 +29,10 @@ plugin.tx_bootstrap_package {
 
 # JavaScript
 
+There are currently no defined defaults for all options of the cookie consent. It´s indented to be customized by the user since the needs vary a lot depending on project and use-case.
+
+## Events
+
 | Event                        | Description           |
 |------------------------------|-----------------------|
 | bk2k.cookie.enable           | Cookies allowed       |

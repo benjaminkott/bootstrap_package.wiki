@@ -1,4 +1,7 @@
+# Translation
+
 Use TypoScript to override provided language labels with custom settings.
+If you want to help better defaults for the texts in your language please visit the TYPO3 Translation Server https://translation.typo3.org/projects/TYPO3.ext.bootstrap_package/
 
 ```
 plugin.tx_bootstrap_package {
@@ -23,3 +26,13 @@ plugin.tx_bootstrap_package {
 | cookieconsent.common.allow   | Allow cookies                                                                   |
 | cookieconsent.common.deny    | Decline                                                                         |
 | cookieconsent.common.link    | Learn more                                                                      |
+
+# JavaScript
+
+| Event                        | Description           |
+|------------------------------|-----------------------|
+| bk2k.cookie.enable           | Cookies allowed       |
+| bk2k.cookie.disable          | Cookies disallowed    |
+| bk2k.cookie.revoke           | User revoked choices  |
+| bk2k.cookie.popupopen        | Cookie consent opened |
+| bk2k.cookie.popupclose       | Cookie consent closed |

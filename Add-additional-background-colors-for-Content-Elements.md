@@ -1,5 +1,12 @@
 ## PageTsConfig
 
+The easiest way to add new colors to the selector in the backend is
+by adding them through `PageTsConfig`, as you would extend any form
+in the TYPO3 backend.
+
+You can read more about PageTsConfig in the official TYPO3 Documentation.
+https://docs.typo3.org/typo3cms/TSconfigReference/UsingSetting/Index.html#page-tsconfig
+
 ```
 TCEFORM {
     tt_content {

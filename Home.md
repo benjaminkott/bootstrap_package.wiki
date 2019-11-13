@@ -1,4 +1,4 @@
-Welcome to the Bootstrap Package wiki!
+# Welcome to the Bootstrap Package wiki!
 
 You can find here some additional information which has not found it's way to the [official documentation](https://docs.typo3.org/p/bk2k/bootstrap-package/master/en-us/) so far.
 

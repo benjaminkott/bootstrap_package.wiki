@@ -9,3 +9,7 @@ You can find here some additional information which has not found it's way to th
 1. [Disable typoscript less override](https://github.com/benjaminkott/bootstrap_package/wiki/Disable-typoscript-less-override)
 1. [Include external WebFont](https://github.com/benjaminkott/bootstrap_package/wiki/Include-external-WebFont)
 1. [Using Bullet Lists of type Definition list](https://github.com/benjaminkott/bootstrap_package/wiki/Using-Bullet-Lists-of-type-Definition-list)
+
+### Documentation News
+
+* [Image Rendering](https://docs.typo3.org/p/bk2k/bootstrap-package/master/en-us/Configuration/ImageRendering/Index.html)

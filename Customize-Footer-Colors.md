@@ -1,3 +1,4 @@
+## TypoScript Constants
 ```
 plugin.bootstrap_package.settings.scss {
     # Update primary and secondary colors

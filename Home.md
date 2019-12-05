@@ -9,6 +9,7 @@ You can find here some additional information which has not found it's way to th
 1. [Disable typoscript less override](https://github.com/benjaminkott/bootstrap_package/wiki/Disable-typoscript-less-override)
 1. [Include external WebFont](https://github.com/benjaminkott/bootstrap_package/wiki/Include-external-WebFont)
 1. [Using Bullet Lists of type Definition list](https://github.com/benjaminkott/bootstrap_package/wiki/Using-Bullet-Lists-of-type-Definition-list)
+1. [Code Snippets](Code-Snippets)
 
 ### Documentation News
 

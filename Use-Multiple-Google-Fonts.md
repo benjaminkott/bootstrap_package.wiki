@@ -1,4 +1,4 @@
-constants.typoscript
+**constants.typoscript**
 
 ```
 page {
@@ -16,7 +16,7 @@ plugin.bootstrap_package.settings.scss {
 }
 ```
 
-setup.typoscript
+**setup.typoscript**
 ```
 page {
     includeCSSLibs {

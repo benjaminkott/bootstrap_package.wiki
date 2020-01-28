@@ -8,6 +8,7 @@ You can find here some additional information which has not found it's way to th
 1. [Customize Footer Colors](Customize-Footer-Colors)
 1. [Disable typoscript less override](Disable-typoscript-less-override)
 1. [Include external WebFont](Include-external-WebFont)
+1. [Use Multiple Google Fonts](Use-Multiple-Google-Fonts)
 1. [Using Bullet Lists of type Definition list](Using-Bullet-Lists-of-type-Definition-list)
 1. [Code Snippets](Code-Snippets)
 

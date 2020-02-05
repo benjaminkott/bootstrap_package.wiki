@@ -14,3 +14,5 @@ Nginx:
 You must add this line at the end of the config:
 `ModPagespeedUrlValuedAttribute source srcset image`
 And reload your webserver.
+
+Full documentation: https://www.modpagespeed.com/doc/domains#url-valued-attributes

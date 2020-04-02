@@ -8,9 +8,11 @@ plugin.tx_bootstrap_package {
     _LOCAL_LANG {
         default {
             cookieconsent.common.header = We got Cookies!
+            cookieconsent.common.message = This website uses cookies to ensure you get the best experience on our website.
         }
         de {
             cookieconsent.common.header = Wir haben Kekse!
+            cookieconsent.common.message = Diese Website verwendet Kekse, um sicherzustellen, dass Sie die beste Erfahrung auf unserer Website machen können.
         }
     }
 }

@@ -18,7 +18,7 @@
         pluginName="Pi2" 
         controller="Search" 
         action="search" method="post" 
-        pageUid="{theme.searchPid}"
+        pageUid="{settings.pageIds.search}"
     >
         <div class="input-group">
             <f:form.textfield name="search[sword]" class="form-control" />

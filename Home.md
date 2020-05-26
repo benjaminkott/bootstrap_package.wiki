@@ -4,6 +4,7 @@ You can find here some additional information which has not found it's way to th
 
 1. [Add additional Background Colors to Content Elements](Add-additional-Background-Colors-to-Content-Elements)
 1. [Allow content slide configuration for all layouts and colPos](Allow-content-slide-configuration-for-all-layouts-and-colPos)
+1. [Add Indexed Search to Navbar](Add-Indexed-Search-to-Navbar)
 1. [Customize Cookie Consent](Customize-Cookie-Consent)
 1. [Customize Footer Colors](Customize-Footer-Colors)
 1. [Disable typoscript less override](Disable-typoscript-less-override)

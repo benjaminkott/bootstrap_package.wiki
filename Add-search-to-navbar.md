@@ -13,20 +13,27 @@
 3. Overwrite Drop-In-Partial `Navigation/MainAfter` or `Navigation/MainBefore` in `Page/DropIn` within your Sitepackage
 
    ```html
-    <f:form 
-        extensionName="IndexedSearch"
-        pluginName="Pi2" 
-        controller="Search" 
-        action="search" method="post" 
-        pageUid="{settings.pageIds.search}"
-    >
-        <div class="input-group">
-            <f:form.textfield name="search[sword]" class="form-control" />
-            <div class="input-group-append">
-              <button class="btn btn-primary" type="submit">Search</button>
-            </div>
-        </div>
-    </f:form>
+    <ul class="navbar-nav">
+        <li class="nav-item">
+            <f:form
+                extensionName="IndexedSearch"
+                pluginName="Pi2"
+                controller="Search"
+                action="search" method="post"
+                pageUid="{settings.pageIds.search}"
+            >
+                <div class="input-group">
+                    <f:form.textfield
+                        name="search[sword]"
+                        class="form-control"
+                    />
+                    <div class="input-group-append">
+                    <button class="btn btn-primary" type="submit">Search</button>
+                    </div>
+                </div>
+            </f:form>
+        </li>
+    </ul>
    ```
 
 

@@ -47,6 +47,8 @@ are always added. Whatever you set `frame-backgrounds` to it will be added to
 the default setting. You can also overwrite the default ones. In the end, both
 settings will be merged and then processed.
 
+Please be also aware, that multiple new colors need to be comma seperated in one line in the TypoScript Constants.
+
 
 **WARNING**
 

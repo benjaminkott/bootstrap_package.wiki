@@ -25,13 +25,6 @@ page {
             external = 1
             disableCompression = 1
             excludeFromConcatenation = 1
-            fontLoader {
-                families {
-                    0 = Amatic SC:700
-                    1 = Oswald:400:700
-                }
-                enabled = 1
-            }
         }
     }
 }

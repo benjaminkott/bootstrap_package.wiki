@@ -8,13 +8,6 @@ page.includeCSSLibs {
         external = 1
         disableCompression = 1
         excludeFromConcatenation = 1
-        fontLoader {
-            families {
-                0 = Font Awesome 5 Free:400,900
-                1 = Font Awesome 5 Brands
-            }
-            enabled = 1
-        }
     }
 }
 ```

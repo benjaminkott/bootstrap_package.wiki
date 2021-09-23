@@ -1,4 +1,4 @@
-### User Function Function:
+### User Function Function
 
 ```typoscript
 [SOME CONDITION]

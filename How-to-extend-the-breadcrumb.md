@@ -32,7 +32,15 @@ class TypoScriptUserFunc
      */
     public function breadrumbValue(string $content, array $conf): string
     {
-        return 'ACTIVE VALUE';
+        $queryParams = $GLOBALS['TYPO3_REQUEST']->getQueryParams() ?? [];
+        if (!isset($queryParams['tx_package_show']['documentId'])) {
+            return '';
+        }
+
+        // @TODO RESOLVE VALUE
+        $value = $queryParams['tx_package_show']['documentId'];
+
+        return $value;
     }
 }
 ```

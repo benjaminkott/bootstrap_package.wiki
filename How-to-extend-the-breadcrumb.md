@@ -1,4 +1,4 @@
-**Basic Usage:**
+### User Function Function:
 
 ```typoscript
 [SOME CONDITION]
@@ -45,7 +45,7 @@ class TypoScriptUserFunc
 }
 ```
 
-**Remove "Show" Page from Breadcrumb:**
+### Remove "Show" Page from Breadcrumb
 
 ```
 Home \ Module \ Show \ ACTIVE VALUE

@@ -15,7 +15,7 @@ Syntax:
 ### Slide Content in ColPos 'AfterContent':
 page.theme.pagelayout.default.colPos.9.slide = -1
 ### Slide Content in ColPos 'Border':
-page.theme.pagelayout.subnavigation_right.colPos3.slide = -1
+page.theme.pagelayout.subnavigation_right.colPos.3.slide = -1
 
 ## Fluid Example:
     <f:cObject typoscriptObjectPath="lib.dynamicContent" data="{colPos: '9', slide: '-1'}" />

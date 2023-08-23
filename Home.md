@@ -7,7 +7,7 @@ You can find here some additional information which has not found it's way to th
 1. [Add Indexed Search to Navbar](Add-Indexed-Search-to-Navbar)
 1. [Customize Cookie Consent](Customize-Cookie-Consent)
 1. [Customize Footer Colors](Customize-Footer-Colors)
-1. [Disable typoscript less override](Disable-typoscript-less-override)
+1. [Disable SCSS variable typoscript override](disable-scss-variable-typoscript-override)
 1. [Include external WebFont](Include-external-WebFont)
 1. [Use Any Google Font](Use-Any-Google-Font)
 1. [Use Multiple Google Fonts](Use-Multiple-Google-Fonts)

@@ -43,7 +43,7 @@ plugin.bootstrap_package.settings.scss {
 **NOTE**
 
 By default the background colors `primary`, `secondary`, `light` and `dark`
-are always added. Whatever you set `frame-backgrounds` to it will be added to
+are always added. Whatever you set `frame-backgrounds` to, it will be added to
 the default setting. You can also overwrite the default ones. In the end, both
 settings will be merged and then processed.
 
